@@ -11,6 +11,7 @@ theme_overrides:
     show: true
     text: "{title} Code and Cold Club 2026"
     show_slide_number: true
+    hide_on_title: false
   toc:
     numbered: true
 theme: horizon
