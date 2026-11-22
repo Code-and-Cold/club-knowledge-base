@@ -1,28 +1,20 @@
 # In Priority
 
-- Golang base. (Comparison with other languages included).
-
 # New tech in an hour
 
-- Docker (practice alligned)
 - How to setup your own VPN server
-- How to manage ssh connections best practices (software, bastion host, etc)
+- SSH best practices (software, bastion host, integrations, etc)
 
 # Algos
 
-- Sorting
-- OOP vs Functional Programming
-- Recursion
-- Dynamic Programming
-- Hashing and HashMaps
+- Use book
 
 # + Possible new category: CyberSec Thursday
 
 # Other
 
-- Client-server architecture
+- Client-server architecture practice
 
 # Requests
 
-- Algos.
-
+- Algos
